@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b2140"/>
+      <stop offset="30%" stop-color="#5a3350"/>
+      <stop offset="55%" stop-color="#c05a44"/>
+      <stop offset="72%" stop-color="#e8a24a"/>
+      <stop offset="100%" stop-color="#f3c869"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#fce3a0" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f3a24a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f3a24a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a5326"/>
+      <stop offset="100%" stop-color="#2c1c10"/>
+    </linearGradient>
+    <linearGradient id="fieldGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8a24a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e8a24a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#sky)"/>
+  <circle cx="300" cy="560" r="260" fill="url(#sun)"/>
+
+  <rect x="0" y="520" width="600" height="380" fill="url(#field)"/>
+  <rect x="0" y="500" width="600" height="120" fill="url(#fieldGlow)"/>
+
+  <g stroke="#3a2412" stroke-width="2" opacity="0.6">
+    <!-- generative-looking wheat stalks -->
+    <path d="M20 900 C 15 780, 30 700, 22 560" fill="none"/>
+    <path d="M48 900 C 40 800, 55 720, 46 580" fill="none"/>
+    <path d="M76 900 C 70 790, 84 710, 74 560" fill="none"/>
+    <path d="M104 900 C 96 800, 112 700, 100 570" fill="none"/>
+    <path d="M132 900 C 126 780, 140 705, 128 560" fill="none"/>
+    <path d="M160 900 C 152 795, 168 715, 156 575" fill="none"/>
+    <path d="M188 900 C 182 785, 196 705, 184 560" fill="none"/>
+    <path d="M216 900 C 208 800, 224 710, 212 570" fill="none"/>
+    <path d="M244 900 C 238 790, 252 700, 240 560" fill="none"/>
+    <path d="M272 900 C 264 795, 280 715, 268 575" fill="none"/>
+    <path d="M300 900 C 294 785, 308 705, 296 560" fill="none"/>
+    <path d="M328 900 C 320 800, 336 710, 324 570" fill="none"/>
+    <path d="M356 900 C 350 790, 364 700, 352 560" fill="none"/>
+    <path d="M384 900 C 376 795, 392 715, 380 575" fill="none"/>
+    <path d="M412 900 C 406 785, 420 705, 408 560" fill="none"/>
+    <path d="M440 900 C 432 800, 448 710, 436 570" fill="none"/>
+    <path d="M468 900 C 462 790, 476 700, 464 560" fill="none"/>
+    <path d="M496 900 C 488 795, 504 715, 492 575" fill="none"/>
+    <path d="M524 900 C 518 785, 532 705, 520 560" fill="none"/>
+    <path d="M552 900 C 544 800, 560 710, 548 570" fill="none"/>
+    <path d="M580 900 C 574 790, 588 700, 576 560" fill="none"/>
+  </g>
+
+  <rect width="600" height="900" fill="#000" opacity="0.18"/>
+  <rect width="600" height="240" fill="#150f1e" opacity="0.35"/>
+</svg>
